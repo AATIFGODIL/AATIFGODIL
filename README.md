@@ -13,6 +13,6 @@
 <a href="#aatif"><img src="svg/tools.svg" width="100%" alt="Tools"></a>
 <a href="#aatif"><img src="svg/toolbelt.svg" width="100%" alt="Python, JavaScript, TypeScript, Java, Go, React, Next.js, Tailwind, Vercel, Figma, Node.js, Express, Firebase, Prisma, Cloudflare, Expo, Google Cloud, Antigravity"></a>
 
-<a href="https://aatifgodil.in"><img src="svg/site.svg" width="100%" alt="AATIFGODIL.IN"></a>
+<a href="https://aatifgodil.com"><img src="svg/site.svg" width="100%" alt="AATIFGODIL.COM"></a>
 
 </div>
